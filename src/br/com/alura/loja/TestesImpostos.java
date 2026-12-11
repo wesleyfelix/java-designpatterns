@@ -9,7 +9,7 @@ import java.math.BigDecimal;
 
 public class TestesImpostos {
     public static void main(String[] args) {
-        Oracamento oracamento = new Oracamento(new BigDecimal("100"));
+        Oracamento oracamento = new Oracamento(new BigDecimal("100"), 1);
         CalculadoraDeImpostos calculadora = new CalculadoraDeImpostos();
         System.out.println(calculadora.calcular(oracamento, new ICMS()));
     }
